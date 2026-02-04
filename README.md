@@ -3,7 +3,7 @@
 **Data Analytics | Data Engineering | Data Science (em evolução)**
 📍 Itupeva – SP, Brasil
 
-Profissional de dados com **25+ anos de experiência** em **Business Intelligence e Analytics**, atuando atualmente com foco em **Data Engineering e pipelines de dados modernos**.
+Profissional de dados com **25+ anos de experiência** em **Business Intelligence e Analytics**, atuando atualmente com foco em **(Data Engineering & Data Science) e pipelines de dados modernos**.
 Tenho forte experiência em **ambientes corporativos e industriais**, trabalhando com **integração de dados, automação, SQL, Python e arquitetura analítica**, sempre conectando dados a decisões de negócio.
 
 ---
